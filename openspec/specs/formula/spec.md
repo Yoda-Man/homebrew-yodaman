@@ -10,7 +10,7 @@ The formula SHALL install the `yodaman` package from the npm registry tarball na
 
 #### Scenario: Install
 - **WHEN** the user runs `brew install Yoda-Man/yodaman/yodaman`
-- **THEN** Homebrew downloads `https://registry.npmjs.org/yodaman/-/yodaman-0.6.6.tgz` and checks its sha256 `895a858f74fb125a31ce979d90649bc6d625c656cd28eb1a5b164296abbc0e87`
+- **THEN** Homebrew downloads the formula's `url` and checks the file against its `sha256`
 
 #### Scenario: Tap first
 - **WHEN** the user runs `brew tap Yoda-Man/yodaman` and then `brew install yodaman`
